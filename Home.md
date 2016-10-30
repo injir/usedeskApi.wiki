@@ -1,7 +1,7 @@
 Welcome to the usedeskApi wiki!
 # Общие параметры
 Каждый метод API имеет собственный набор входных параметров. Помимо этого, существуют общие параметры, которые могут быть использованы во всех методах:
-## # метод loadAll
+## # метод loadByCompanyLimit
 ***
 * id
 `{'name' => 'id',
@@ -51,3 +51,102 @@ Welcome to the usedeskApi wiki!
                         'table' => 'Model\Client_companies',
                         'required' => false,
                         'validate' => true}`
+## # метод loadAll
+***
+
+* id
+`{'name' => 'id',
+'type' => 'Int',
+'required' => false}`
+* country
+`{ 'name' => 'country',
+                            'type' => 'String',
+                            'required' => true}`
+* city
+`{ 'name' => 'city',
+                            'type' => 'String',
+                            'required' => true}`
+* position
+`{ 'name' => 'position',
+                        'type' => 'String',
+                        'required' => false}`
+* address
+`{  'name' => 'address',
+                            'type' => 'String',
+                            'required' => true}`
+* type
+`{    'name' => 'type',
+                            'type' => 'String',
+                            'required' => false}`
+
+### emails
+***
+* id
+`{'name' => 'id',
+'type' => 'Int',
+'required' => false}`
+* email
+`{ 'name' => 'email',
+                            'type' => 'String',
+                            'required' => true}`
+
+### messengers
+***
+* id
+`{'name' => 'id',
+'type' => 'Int',
+'required' => false}`
+* identity
+`{ 'name' => 'identity',
+                            'type' => 'String',
+                            'required' => true}`
+* type
+`{ 'name' => 'type',
+                            'type' => 'String',
+                            'required' => false}`
+
+### phones
+***
+* id
+`{'name' => 'id',
+'type' => 'Int',
+'required' => false}`
+* phone
+`{ 'name' => 'phone',
+                            'type' => 'String',
+                            'required' => true}`
+* type
+`{  'name' => 'type',
+                            'type' => 'String',
+                            'required' => false}`
+
+### sites
+***
+* id
+`{'name' => 'id',
+'type' => 'Int',
+'required' => false}`
+* url
+`{  'name' => 'url',
+                            'type' => 'String',
+                            'required' => true}`
+
+
+### social_networks
+***
+* id
+`{'name' => 'id',
+'type' => 'Int',
+'required' => false}`
+* phone
+`{ 'name' => 'phone',
+                            'type' => 'String',
+                            'required' => true}`
+* url
+`{  'name' => 'url',
+                            'type' => 'String',
+                            'required' => true}`
+* type
+`{  'name' => 'type',
+                            'type' => 'String',
+                            'required' => false}`
