@@ -150,3 +150,44 @@ Welcome to the usedeskApi wiki!
 `{  'name' => 'type',
                             'type' => 'String',
                             'required' => false}`
+
+
+## метод loadByCompanyId
+***
+* id
+`{'name' => 'id',
+'type' => 'Int',
+'required' => false}`
+* name
+`{ 'name' => 'name',
+                        'type' => 'String',
+                        'required' => true}`
+* message
+`{   'name' => 'message',
+                        'type' => 'String',
+                        'required' => true}`
+* enabled
+`{ 'name' => 'enabled',
+                        'type' => 'Bool',
+                        'default' => '1',
+                        'required' => false}`
+* company_id
+`{'name' => 'company_id',
+                        'type' => 'CompanyId',
+                        'required' => false}`
+
+## метод loadByParentId
+***
+### actions
+* action
+`{   'name' => 'action',
+                            'type' => 'String',
+                            'required' => true}`
+* value
+`{ 'name' => 'value',
+                            'type' => 'String',
+                            'required' => true}`
+* id
+`{'name' => 'id',
+                            'type' => 'Int',
+                            'required' => false}`
